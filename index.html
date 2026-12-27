@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Adlak | Software Developer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="ambient-glow"></div>
+    <div class="grid-lines"></div>
+
+    <header class="top-header">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="#home" class="brand-logo">
+                <span class="brand-icon"><i class="fas fa-terminal"></i></span>
+                <span class="brand-divider"></span>
+                <span class="brand-text">Deepak<br>Adlak</span>
+            </a>
+
+            <nav class="pill-nav d-none d-lg-flex" id="pillNav">
+                <a href="#home" class="nav-item-link active">Home</a>
+                <a href="#about" class="nav-item-link">About</a>
+                <a href="#skills" class="nav-item-link">Skills</a>
+                <a href="#experience" class="nav-item-link">Experience</a>
+                <a href="#projects" class="nav-item-link">Projects</a>
+                <a href="#achievements" class="nav-item-link">Achievements</a>
+            </nav>
+
+            <div class="header-actions d-flex align-items-center gap-3">
+                <a href="#contact" class="btn-pill-outline"><i class="fas fa-paper-plane me-2"></i>Contact</a>
+                <a href="Deepak_Adlak_Resume.pdf"  target="_blank" class="btn-text-link">Resume</a>
+                <button class="btn-terminal-trigger" data-bs-toggle="modal" data-bs-target="#terminalModal" title="Open Developer Terminal">
+    <i class="fas fa-terminal"></i> <span>CLI</span>
+</button>
+                <button class="mobile-menu-btn d-lg-none" id="menuBtn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+
+        <div class="mobile-dropdown d-lg-none" id="mobileDropdown">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#contact">Contact</a>
+            <a href="Deepak_Adlak_Resume.pdf" target="_blank">Resume</a>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <video autoplay muted loop playsinline class="hero-bg-video">
+            <source src="assets/demo.mp4" type="video/mp4">
+        </video>
+        <!-- Interactive Developer Terminal Modal -->
+<div class="modal fade" id="terminalModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content terminal-window">
+            <div class="terminal-header">
+                <div class="terminal-dots">
+                    <span class="dot-red" data-bs-dismiss="modal"></span>
+                    <span class="dot-yellow"></span>
+                    <span class="dot-green"></span>
+                </div>
+                <span class="terminal-title">deepak@bist-bhopal:~ (bash)</span>
+            </div>
+            <div class="terminal-body" id="terminalOutput">
+                <p class="term-line">Welcome to Deepak Adlak's Interactive CLI v1.0</p>
+                <p class="term-line muted">Type <span class="cmd-hint">help</span> to see available commands.</p>
+            </div>
+            <div class="terminal-input-row">
+                <span class="prompt">deepak@dev:~$</span>
+                <input type="text" id="terminalInput" placeholder="type 'help', 'skills', 'dsa', 'projects'..." autocomplete="off">
+            </div>
+        </div>
+    </div>
+</div>
+        <div class="hero-vignette"></div>
+
+        <div class="container position-relative z-2">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-8 text-center text-lg-start reveal-up">
+                    <p class="kicker-text">CODE. BUILD. GET PLACED.</p>
+                    <h1 class="hero-title">
+                        Building Software That <span class="focus-box">Solves</span> Real Problems!
+                    </h1>
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong>Deepak Adlak</strong> — a Computer Science & Engineering student at BIST Bhopal specializing in <span id="role" class="accent-text">Full-Stack Development</span>.
+                    </p>
+
+                    <div class="stat-strip justify-content-center justify-content-lg-start">
+                        <div class="mini-avatars">
+                            <span><i class="fab fa-java"></i></span>
+                            <span><i class="fab fa-react"></i></span>
+                            <span><i class="fab fa-node-js"></i></span>
+                            <span><i class="fas fa-database"></i></span>
+                        </div>
+                        <p class="mb-0"><strong class="accent-text">300+</strong> DSA problems solved across LeetCode, GFG & CodeChef</p>
+                    </div>
+
+                    <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3 mt-4">
+                        <a href="#projects" class="btn-orange">Explore Projects <i class="fas fa-arrow-right ms-2"></i></a>
+                        <a href="Deepak_Adlak_Resume.pdf" target="_blank" class="btn-dark-glass">View Resume</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 text-center reveal-up">
+                    <div class="hero-photo-frame mx-auto">
+                        <img src="assets/profile.jpg" alt="Deepak Adlak" class="hero-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="content-section">
+        <div class="container">
+            <div class="section-head reveal-up">
+                <p class="kicker-text">BACKGROUND & ACADEMICS</p>
+                <h2>About & <span class="accent-text">Education</span></h2>
+            </div>
+
+            <div class="glass-panel mb-4 reveal-up">
+                <p class="about-lead mb-0">
+                    Computer Science and Engineering student with a strong foundation in Java, web development, and database technologies. Skilled in HTML, CSS, JavaScript, React.js, SQL, and Git/GitHub, with hands-on experience developing web-based projects and learning the MERN stack (Node.js, Express.js, MongoDB).
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4 reveal-up">
+                    <div class="glass-card h-100">
+                        <span class="year-tag">2024 – 2027</span>
+                        <h4>B.Tech in Computer Science</h4>
+                        <p class="muted-text">Bansal Institute of Science and Technology, Bhopal</p>
+                        <div class="score-line">CGPA: <span>7.34 (Till 6th Sem)</span></div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal-up">
+                    <div class="glass-card h-100">
+                        <span class="year-tag">2021 – 2024</span>
+                        <h4>Diploma in Computer Science</h4>
+                        <p class="muted-text">Government Polytechnic College, Harda</p>
+                        <div class="score-line">CGPA: <span>5.98</span></div>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal-up">
+                    <div class="glass-card h-100">
+                        <span class="year-tag">2020 – 2021</span>
+                        <h4>Secondary Education (Class X)</h4>
+                        <p class="muted-text">Saraswati Shishu Vidhya Mandir, Athner</p>
+                        <div class="score-line">Percentage: <span>79%</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="content-section">
+        <div class="container">
+            <div class="section-head reveal-up">
+                <p class="kicker-text">TECH STACK & CORE</p>
+                <h2>Technical <span class="accent-text">Skills</span></h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="glass-card h-100">
+                        <h5 class="card-heading">Programming</h5>
+                        <div class="chip-group">
+                            <span>Java</span>
+                            <span>C / C++ (Basic)</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="glass-card h-100">
+                        <h5 class="card-heading">Web Development</h5>
+                        <div class="chip-group">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="glass-card h-100">
+                        <h5 class="card-heading">Databases & Tools</h5>
+                        <div class="chip-group">
+                            <span>MySQL</span>
+                            <span>MongoDB</span>
+                            <span>Git & GitHub</span>
+                            <span>VS Code</span>
+                            <span>IntelliJ IDEA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 reveal-up">
+                    <div class="glass-card h-100">
+                        <h5 class="card-heading">Core & Languages</h5>
+                        <div class="chip-group">
+                            <span>DSA</span>
+                            <span>OOP</span>
+                            <span>DBMS</span>
+                            <span>English</span>
+                            <span>Hindi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="content-section">
+        <div class="container">
+            <div class="section-head reveal-up">
+                <p class="kicker-text">WORK & CREDENTIALS</p>
+                <h2>Internship & <span class="accent-text">Certifications</span></h2>
+            </div>
+
+            <div class="glass-card mb-4 reveal-up">
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+                    <h4 class="mb-0">C/C++ Programming Intern — <span class="accent-text">Cognizyz Technologies</span></h4>
+                    <span class="year-tag">Jan 2025</span>
+                </div>
+                <ul class="clean-list mt-3 mb-0">
+                    <li>Developed and optimized algorithm-based applications to enhance problem-solving efficiency.</li>
+                    <li>Applied core OOP principles to improve system modularity and reduce code redundancy by 20%.</li>
+                </ul>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4 reveal-up">
+                    <div class="glass-card h-100">
+                        <span class="year-tag">Cisco Networking Academy</span>
+                        <h5 class="mt-2">JavaScript Essentials 1</h5>
+                        <p class="muted-text small mb-0">Certified in core JavaScript programming, DOM manipulation, and web infrastructure.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal-up">
+                    <div class="glass-card h-100">
+                        <span class="year-tag">HackerRank</span>
+                        <h5 class="mt-2">Technical Verifications</h5>
+                        <p class="muted-text small mb-0">Earned verified certifications in SQL (Basic), Java (Basic), and Problem Solving (Basic).</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal-up">
+                    <div class="glass-card h-100">
+                        <span class="year-tag">Deloitte Australia (Forage) • Oct 2025</span>
+                        <h5 class="mt-2">Cyber Job Simulation</h5>
+                        <p class="muted-text small mb-0">Completed practical cybersecurity tasks including threat analysis and risk mitigation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="content-section">
+        <div class="container">
+            <div class="section-head reveal-up">
+                <p class="kicker-text">REAL-WORLD WORK</p>
+                <h2>Featured <span class="accent-text">Projects</span></h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 reveal-up">
+                    <div class="project-box h-100">
+                        <div class="project-img-wrap">
+                            <img src="assets/kaamgar.png" alt="Kaamgar Connect">
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="year-tag">Service Marketplace</span>
+                                <div class="icon-links">
+                                    <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+                                    <a href="#" target="_blank"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                            <h4>Kaamgar - Connect</h4>
+                            <p class="muted-text small">
+                                Full-stack web application connecting local service workers with customers. Reduced local service hiring time by 40% and managed 50+ user profiles using MongoDB.
+                            </p>
+                            <div class="chip-group mb-3">
+                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Node.js</span><span>MongoDB</span>
+                            </div>
+                            <button class="btn-pill-outline btn-sm" data-bs-toggle="modal" data-bs-target="#videoModal">
+                                <i class="fas fa-play me-2"></i>Watch Demo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 reveal-up">
+                    <div class="project-box h-100">
+                        <div class="project-img-wrap">
+                            <img src="assets/college.png" alt="College Information System">
+                        </div>
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="year-tag">Centralized Web Platform</span>
+                                <div class="icon-links">
+                                    <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+                                    <a href="#" target="_blank"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                            <h4>College Information System</h4>
+                            <p class="muted-text small">
+                                Built a centralized web-based platform to manage and display college data, improving information accessibility by 30% for 500+ students.
+                            </p>
+                            <div class="chip-group mb-3">
+                                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>SQL</span>
+                            </div>
+                            <button class="btn-pill-outline btn-sm" data-bs-toggle="modal" data-bs-target="#videoModal">
+                                <i class="fas fa-play me-2"></i>Watch Demo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="content-section">
+        <div class="container">
+            <div class="section-head reveal-up">
+                <p class="kicker-text">CONSISTENCY & TRAINING</p>
+                <h2>Achievements & <span class="accent-text">Bootcamps</span></h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 reveal-up">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-3"><i class="fas fa-trophy accent-text me-2"></i>Coding Milestones</h4>
+                        <ul class="clean-list mb-0">
+                            <li>Solved <strong>300+ coding problems</strong> across competitive platforms.</li>
+                            <li><strong>100+ problems on LeetCode</strong> (50-Day Badge 2025 & 50-Day Badge 2026).</li>
+                            <li><strong>150+ problems</strong> solved on GeeksforGeeks (GFG).</li>
+                            <li><strong>50+ problems</strong> solved on CodeChef.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 reveal-up">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-3"><i class="fas fa-laptop-code accent-text me-2"></i>Bootcamps & Badges</h4>
+                        <ul class="clean-list mb-0">
+                            <li><strong>Build with AI Bootcamp</strong> — Hack2Skill</li>
+                            <li><strong>Industrial Training</strong> — Hardware & Networking</li>
+                            <li><strong>HackerRank Badges</strong> — Verified skill badges in C, C++, and Java</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="content-section">
+        <div class="container">
+            <div class="section-head reveal-up">
+                <p class="kicker-text">LET'S CONNECT</p>
+                <h2>Get In <span class="accent-text">Touch</span></h2>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-5 reveal-up">
+                    <div class="glass-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <h4>Start a Conversation</h4>
+                            <p class="muted-text small mb-4">Open for Software Development, Full-Stack, and Internship opportunities.</p>
+                            <div class="contact-row"><i class="fas fa-envelope accent-text"></i><span>dadlak908@gmail.com</span></div>
+                            <div class="contact-row"><i class="fas fa-phone accent-text"></i><span>+91 9098339896</span></div>
+                            <div class="contact-row"><i class="fas fa-location-dot accent-text"></i><span>Betul / Bhopal, Madhya Pradesh</span></div>
+                        </div>
+                        <div class="social-bar mt-4">
+                            <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://leetcode.com/" target="_blank"><i class="fas fa-code"></i></a>
+                            <a href="https://www.hackerrank.com/" target="_blank"><i class="fab fa-hackerrank"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7 reveal-up">
+                    <form id="contactForm" class="glass-card h-100">
+                        <div class="mb-3">
+                            <input type="text" id="name" class="dark-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" id="email" class="dark-input" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea id="message" rows="4" class="dark-input" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-orange w-100">Send Message <i class="fas fa-arrow-right ms-2"></i></button>
+                        <p id="formStatus" class="status-msg mt-2 mb-0"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p class="mb-0">© 2026 Deepak Adlak. Crafted with HTML, CSS, Bootstrap & JavaScript.</p>
+    </footer>
+
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content dark-modal">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title">Project Walkthrough Demo</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <video controls class="w-100" id="modalVideo">
+                        <source src="assets/demo.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="
